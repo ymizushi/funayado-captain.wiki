@@ -1,4 +1,4 @@
-# 設計
+# アーキテクチャ
 
 ## イベントフロー
 https://miro.com/app/board/uXjVPA7Z1Gw=/
